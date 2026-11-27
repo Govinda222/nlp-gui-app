@@ -13,3 +13,6 @@ __pycache__/
 
 # Environment variables / API keys (useful once you add NLP APIs!)
 .env
+
+# Local user database
+db.json
